@@ -2,4 +2,5 @@
 [hue oozie](https://blog.csdn.net/zkf541076398/article/details/79941581)<br>
 [hue oozie cron](https://www.cnblogs.com/mr-ivan/p/6593550.html)<br>
 [hue oozie 工作流](https://blog.csdn.net/zkf541076398/article/details/79941581)<br>
+[创建共享库时遇到log4j:ERROR Could not instantiate class [org.cloudera.log4j.redactor.RedactorAppender].](https://cloud.tencent.com/developer/article/1419295)
 
